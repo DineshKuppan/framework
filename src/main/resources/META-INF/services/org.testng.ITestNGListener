@@ -1,2 +1,2 @@
-com.vimalselvam.testng.listener.ExtentTestNgFormatter
-dev.bytes2gram.listeners.TestNGListenerInvoker
+dev.bytes2gram.core.listeners.WebDriverLifecycleListener
+dev.bytes2gram.core.reporting.EnvironmentWriter
